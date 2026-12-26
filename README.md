@@ -4,8 +4,8 @@
 
 ## Download
 
-- **[Download the latest release](https://github.com/bostandgiev137-cloud/FreeRide-Releases/releases/latest)**
-- [Browse all releases](https://github.com/bostandgiev137-cloud/FreeRide-Releases/releases)
+- **[Download the latest release](https://github.com/PsevdoGroup/FreeRide-Releases/releases/latest)**
+- [Browse all releases](https://github.com/PsevdoGroup/FreeRide-Releases/releases)
 
 Download builds only from the GitHub Releases page and read the notes for the version you choose. If no release is listed yet, a public build has not been published.
 
@@ -32,8 +32,8 @@ Follow the release-specific notes if they differ from these general steps.
 
 ### Скачать
 
-- **[Скачать последнюю версию](https://github.com/bostandgiev137-cloud/FreeRide-Releases/releases/latest)**
-- [Все опубликованные версии](https://github.com/bostandgiev137-cloud/FreeRide-Releases/releases)
+- **[Скачать последнюю версию](https://github.com/PsevdoGroup/FreeRide-Releases/releases/latest)**
+- [Все опубликованные версии](https://github.com/PsevdoGroup/FreeRide-Releases/releases)
 
 Скачивайте сборки только со страницы GitHub Releases и читайте описание выбранной версии. Если список релизов пуст, публичная сборка ещё не опубликована.
 
