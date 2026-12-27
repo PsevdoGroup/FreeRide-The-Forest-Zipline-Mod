@@ -4,7 +4,7 @@
 
 [English](#features) · [Русский](#freeride--мод-на-тросы-и-зиплайны-для-the-forest)
 
-**[Download FreeRide 1.0.1.1 — All-in-One ZIP](https://github.com/PsevdoGroup/FreeRide-Releases/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Release notes](https://github.com/PsevdoGroup/FreeRide-Releases/releases/tag/v1.0.1.1-preview1) · [All versions](https://github.com/PsevdoGroup/FreeRide-Releases/releases)
+**[Download FreeRide 1.0.1.1 — All-in-One ZIP](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Release notes](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/tag/v1.0.1.1-preview1) · [All versions](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases)
 
 > Current release: **1.0.1.1 Preview 1**. The build compiled successfully. The previous version was installed on multiple PCs, but the new version and a full three-player co-op session have not yet been verified. Use a separate private world until testing is complete.
 
@@ -21,7 +21,7 @@
 ## Installation on Steam
 
 1. Close The Forest.
-2. [Download the All-in-One ZIP](https://github.com/PsevdoGroup/FreeRide-Releases/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip) and extract the entire archive to a normal folder.
+2. [Download the All-in-One ZIP](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip) and extract the entire archive to a normal folder.
 3. Run `Install-FreeRide.bat` and approve the administrator prompt.
 4. If prompted, select your game folder containing `TheForest.exe`.
 5. Launch the game after `INSTALL OK`.
@@ -49,7 +49,7 @@ Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restar
 
 **Does it work in multiplayer?** Private three-player co-op is a development target, not yet a verified stable feature.
 
-**How do I uninstall or roll back?** Close the game and run `Uninstall-FreeRide.bat` from the extracted package. BepInEx is kept for other mods. Previous builds are available under [Releases](https://github.com/PsevdoGroup/FreeRide-Releases/releases).
+**How do I uninstall or roll back?** Close the game and run `Uninstall-FreeRide.bat` from the extracted package. BepInEx is kept for other mods. Previous builds are available under [Releases](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases).
 
 ---
 
@@ -57,7 +57,7 @@ Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restar
 
 **Бесплатный мод на зиплайны для оригинальной The Forest (2018) на ПК.** Позволяет строить длинные тросы на земле и деревьях без стандартного ограничения длины, подниматься по тросу вверх и перевозить брёвна к верхней точке.
 
-**[Скачать FreeRide 1.0.1.1 для The Forest](https://github.com/PsevdoGroup/FreeRide-Releases/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Описание обновления](https://github.com/PsevdoGroup/FreeRide-Releases/releases/tag/v1.0.1.1-preview1)
+**[Скачать FreeRide 1.0.1.1 для The Forest](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Описание обновления](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/tag/v1.0.1.1-preview1)
 
 Текущая сборка — предварительная версия. Компиляция прошла успешно, но полноценная совместная игра втроём ещё не проверена. Для кооператива используйте отдельный приватный мир.
 
@@ -95,6 +95,6 @@ Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restar
 
 ## Support / Поддержка
 
-Report issues through the [GitHub Issues page](https://github.com/PsevdoGroup/FreeRide-Releases/issues). Include the mod version, game version, reproduction steps, and relevant `BepInEx/FreeRide.log` and `BepInEx/LogOutput.log` excerpts. Remove personal information from logs before posting.
+Report issues through the [GitHub Issues page](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/issues). Include the mod version, game version, reproduction steps, and relevant `BepInEx/FreeRide.log` and `BepInEx/LogOutput.log` excerpts. Remove personal information from logs before posting.
 
 This repository contains public downloads and documentation. Development source code is maintained separately. FreeRide is an independent community mod, not an official Endnight Games product.
