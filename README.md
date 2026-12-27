@@ -2,7 +2,9 @@
 
 **FreeRide is a free zipline mod for the original The Forest (2018), Windows PC.** Build longer ground and tree ziplines without the standard 470-unit length limit, ride uphill, and send logs back up the rope. Supports single-player gameplay and experimental private co-op.
 
-[English](#features) · [Русский](#freeride--мод-на-тросы-и-зиплайны-для-the-forest)
+**Official website:** [English](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/) · [Русская версия](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/ru/) · [PsevdoGroup projects](https://psevdogroup.github.io/en/)
+
+**README:** [English](#features) · [Русский](#freeride--мод-на-тросы-и-зиплайны-для-the-forest)
 
 **[Download FreeRide 1.0.1.1 — All-in-One ZIP](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Release notes](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/tag/v1.0.1.1-preview1) · [All versions](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases)
 
@@ -54,6 +56,8 @@ Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restar
 ---
 
 ## FreeRide — мод на тросы и зиплайны для The Forest
+
+**[Официальный сайт FreeRide](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/ru/)** · [Все проекты PsevdoGroup](https://psevdogroup.github.io/)
 
 **Бесплатный мод на зиплайны для оригинальной The Forest (2018) на ПК.** Позволяет строить длинные тросы на земле и деревьях без стандартного ограничения длины, подниматься по тросу вверх и перевозить брёвна к верхней точке.
 
