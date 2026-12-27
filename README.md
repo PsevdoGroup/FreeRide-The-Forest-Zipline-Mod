@@ -8,11 +8,13 @@
 
 **[Download FreeRide 1.0.1.1 — All-in-One ZIP](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Release notes](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/tag/v1.0.1.1-preview1) · [All versions](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases)
 
-> Current release: **1.0.1.1 Preview 1**. The build compiled successfully. The previous version was installed on multiple PCs, but the new version and a full three-player co-op session have not yet been verified. Use a separate private world until testing is complete.
+> Current release: **1.0.1.1 Preview 1**. A three-player session on the preceding build confirmed client uphill travel (up to 783.8 m) and uphill log arrival (397.6 m). The current build includes an experimental fix for long zipline construction from the second endpoint; that fix and full co-op stability still require testing. Use a separate private world until testing is complete.
 
 ## Features
 
 - **Unlimited zipline length:** removes the game's standard length limit for ground and tree ziplines. Terrain, game physics, and available resources still impose practical limits.
+- **Smart Rope Cost:** one rope per seven original rope units, rounded up, with a maximum of 12 ropes for new ground and tree ziplines. Inventory capacity and other building recipes remain unchanged.
+- **Experimental long zipline construction fix:** adjusts network priority near the second endpoint of unfinished ziplines without increasing the global network distance. Multiplayer verification is pending.
 - **Bidirectional zipline travel:** descend using normal game controls; ride uphill with the configurable shortcut near the lower end.
 - **Uphill log transportation:** send one carried log up the zipline.
 - **Configurable controls:** NumPad 5 by default; choose another keyboard key if your keyboard has no numpad.
@@ -28,7 +30,7 @@
 4. If prompted, select your game folder containing `TheForest.exe`.
 5. Launch the game after `INSTALL OK`.
 
-Requires the original, unmodified **The Forest 1.11b (Windows x64)** and **BepInEx 5.4.23.5** (included in the installer when needed). Not for Sons of the Forest. GIROY and ModAPI are not required. Use the same mod version on all co-op PCs.
+Requires the original, unmodified **The Forest 1.11b (Windows x64)** and **BepInEx 5.4.23.5** (included in the installer when needed). Not for Sons of the Forest. GIROY and ModAPI are not required. Install the exact same updated build on all co-op PCs; the version number has not changed.
 
 ## Change the uphill key
 
@@ -49,7 +51,9 @@ Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restar
 
 **Is the mod free and does it work without ModAPI?** Yes. The standalone package is free to download and uses BepInEx.
 
-**Does it work in multiplayer?** Private three-player co-op is a development target, not yet a verified stable feature.
+**How much rope does a zipline require?** Smart Rope Cost rounds the original cost up to one rope per seven original units and caps the result at 12. Finish or cancel unfinished blueprints before switching builds.
+
+**Does it work in multiplayer?** Client travel and log transport have been observed in a private three-player session on the preceding build. The latest long-construction fix remains experimental; every player must use the same updated build. Dedicated servers are unsupported.
 
 **How do I uninstall or roll back?** Close the game and run `Uninstall-FreeRide.bat` from the extracted package. BepInEx is kept for other mods. Previous builds are available under [Releases](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases).
 
@@ -63,11 +67,13 @@ Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restar
 
 **[Скачать FreeRide 1.0.1.1 для The Forest](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Описание обновления](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/tag/v1.0.1.1-preview1)
 
-Текущая сборка — предварительная версия. Компиляция прошла успешно, но полноценная совместная игра втроём ещё не проверена. Для кооператива используйте отдельный приватный мир.
+Текущая сборка — **1.0.1.1 Preview 1**. В предыдущей сборке в сессии втроём подтверждены подъём клиента по тросу (до 783,8 м) и прибытие бревна наверх (397,6 м). Текущая сборка содержит экспериментальное исправление строительства длинных тросов со второго конца; оно и полная стабильность кооператива ещё требуют проверки. Для кооператива используйте отдельный приватный мир.
 
 ### Возможности
 
 - Снятие стандартного ограничения длины зиплайнов (470 игровых единиц).
+- Smart Rope Cost: одна верёвка за каждые начатые семь верёвок оригинальной стоимости, максимум 12 для новых наземных тросов и тросов между деревьями. Вместимость инвентаря и остальные рецепты не изменены.
+- Экспериментальное исправление строительства длинных тросов со второго конца: изменён сетевой приоритет незавершённого зиплайна без увеличения общей дальности синхронизации. Проверка в кооперативе ещё предстоит.
 - Движение по тросам в обе стороны: обычный спуск и подъём.
 - Отправка одного бревна вверх по тросу.
 - Настройка клавиши подъёма, в том числе на клавиатурах без NumPad.
@@ -95,7 +101,7 @@ Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restar
 
 ### Работает ли мод в мультиплеере?
 
-Кооператив находится в стадии проверки. Все участники должны установить одинаковую версию FreeRide. Настройка клавиши у каждого своя. Выделенные серверы не поддерживаются.
+На предыдущей сборке в сессии втроём проверены подъём клиента и перевозка брёвен. Последнее исправление строительства ещё не проверено. Все участники должны установить одну и ту же обновлённую сборку FreeRide, несмотря на неизменный номер версии. Перед сменой сборки завершите или отмените незаконченные чертежи. Настройка клавиши у каждого своя. Выделенные серверы не поддерживаются.
 
 ## Support / Поддержка
 
