@@ -1,55 +1,100 @@
-# FreeRide
+# FreeRide — The Forest Zipline Mod
 
-**FreeRide is a plugin for The Forest (PC).** This repository is the public download page for packaged builds. Development source code is maintained separately.
+**FreeRide is a free zipline mod for the original The Forest (2018), Windows PC.** Build longer ground and tree ziplines without the standard 470-unit length limit, ride uphill, and send logs back up the rope. Supports single-player gameplay and experimental private co-op.
 
-## Download
+[English](#features) · [Русский](#freeride--мод-на-тросы-и-зиплайны-для-the-forest)
 
-- **[Download the latest release](https://github.com/PsevdoGroup/FreeRide-Releases/releases/latest)**
-- [Browse all releases](https://github.com/PsevdoGroup/FreeRide-Releases/releases)
+**[Download FreeRide 1.0.1.1 — All-in-One ZIP](https://github.com/PsevdoGroup/FreeRide-Releases/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Release notes](https://github.com/PsevdoGroup/FreeRide-Releases/releases/tag/v1.0.1.1-preview1) · [All versions](https://github.com/PsevdoGroup/FreeRide-Releases/releases)
 
-Download builds only from the GitHub Releases page and read the notes for the version you choose. If no release is listed yet, a public build has not been published.
+> Current release: **1.0.1.1 Preview 1**. The build compiled successfully. The previous version was installed on multiple PCs, but the new version and a full three-player co-op session have not yet been verified. Use a separate private world until testing is complete.
 
-## Installation
+## Features
+
+- **Unlimited zipline length:** removes the game's standard length limit for ground and tree ziplines. Terrain, game physics, and available resources still impose practical limits.
+- **Bidirectional zipline travel:** descend using normal game controls; ride uphill with the configurable shortcut near the lower end.
+- **Uphill log transportation:** send one carried log up the zipline.
+- **Configurable controls:** NumPad 5 by default; choose another keyboard key if your keyboard has no numpad.
+- **Performance optimization:** adaptive preview updates for longer ropes.
+- **Experimental multiplayer:** designed for a listen host and two friends. Dedicated servers are not supported.
+- **All-in-One installer:** installs compatible BepInEx when absent and preserves existing compatible loader settings and other plugins.
+
+## Installation on Steam
 
 1. Close The Forest.
-2. Download the release archive and extract it.
-3. Run `Install-FreeRide.bat` if the release includes the All-in-One installer. It installs the bundled BepInEx dependency only when needed and then installs FreeRide.
-4. If the release is a plugin-only archive, copy `BepInEx/plugins/FreeRide/FreeRide.dll` into the same path inside your game folder. Plugin-only archives require a compatible BepInEx installation.
-5. Start The Forest through Steam.
+2. [Download the All-in-One ZIP](https://github.com/PsevdoGroup/FreeRide-Releases/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip) and extract the entire archive to a normal folder.
+3. Run `Install-FreeRide.bat` and approve the administrator prompt.
+4. If prompted, select your game folder containing `TheForest.exe`.
+5. Launch the game after `INSTALL OK`.
 
-Follow the release-specific notes if they differ from these general steps.
+Requires the original, unmodified **The Forest 1.11b (Windows x64)** and **BepInEx 5.4.23.5** (included in the installer when needed). Not for Sons of the Forest. GIROY and ModAPI are not required. Use the same mod version on all co-op PCs.
 
-## Compatibility and support
+## Change the uphill key
 
-- Game: **The Forest (PC)**
-- Plugin loader: **BepInEx**
-- Supported game/plugin-loader versions and known issues are listed in each release's notes.
-- When reporting a problem, include the FreeRide version and relevant BepInEx log files.
+Launch the updated game once, close it, then open `BepInEx/config/giroy.freeride.cfg` inside your game folder:
 
-## Русский
+```ini
+[Controls]
+UpwardKey = Keypad5
+```
 
-**FreeRide — плагин для The Forest (ПК).** В этом репозитории публикуются готовые сборки; исходный код разработки хранится отдельно.
+Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restart the game. Each player can choose their own key. Optional settings include hints, preview diagnostics and single-player speed caps.
 
-### Скачать
+## Frequently asked questions
 
-- **[Скачать последнюю версию](https://github.com/PsevdoGroup/FreeRide-Releases/releases/latest)**
-- [Все опубликованные версии](https://github.com/PsevdoGroup/FreeRide-Releases/releases)
+**Can I build a longer zipline in The Forest?** FreeRide removes the standard length restriction; extremely long ropes may still affect performance.
 
-Скачивайте сборки только со страницы GitHub Releases и читайте описание выбранной версии. Если список релизов пуст, публичная сборка ещё не опубликована.
+**How do I go up a zipline or transport logs uphill?** Approach the lower end of a built rope and press the configured key. Carrying logs sends one log instead of the player.
 
-### Установка
+**Is the mod free and does it work without ModAPI?** Yes. The standalone package is free to download and uses BepInEx.
 
-1. Полностью закройте The Forest.
-2. Скачайте архив релиза и распакуйте его.
-3. Если в релизе есть All-in-One установщик, запустите `Install-FreeRide.bat`. Он установит входящий в архив BepInEx, только если совместимый загрузчик ещё не установлен, а затем установит FreeRide.
-4. Если скачан архив только с плагином, скопируйте `BepInEx/plugins/FreeRide/FreeRide.dll` в такой же путь внутри папки игры. Для этого варианта BepInEx должен быть установлен заранее.
-5. Запустите The Forest через Steam.
+**Does it work in multiplayer?** Private three-player co-op is a development target, not yet a verified stable feature.
 
-Если в описании конкретного релиза указаны другие шаги, следуйте именно им.
+**How do I uninstall or roll back?** Close the game and run `Uninstall-FreeRide.bat` from the extracted package. BepInEx is kept for other mods. Previous builds are available under [Releases](https://github.com/PsevdoGroup/FreeRide-Releases/releases).
 
-### Совместимость и помощь
+---
 
-- Игра: **The Forest (ПК)**
-- Загрузчик плагинов: **BepInEx**
-- Поддерживаемые версии игры и BepInEx, а также известные проблемы указаны в описании каждого релиза.
-- При сообщении об ошибке укажите версию FreeRide и приложите соответствующие логи BepInEx.
+## FreeRide — мод на тросы и зиплайны для The Forest
+
+**Бесплатный мод на зиплайны для оригинальной The Forest (2018) на ПК.** Позволяет строить длинные тросы на земле и деревьях без стандартного ограничения длины, подниматься по тросу вверх и перевозить брёвна к верхней точке.
+
+**[Скачать FreeRide 1.0.1.1 для The Forest](https://github.com/PsevdoGroup/FreeRide-Releases/releases/download/v1.0.1.1-preview1/FreeRide_1.0.1.1_Coop_ThreePlayer_AllInOne_x64.zip)** · [Описание обновления](https://github.com/PsevdoGroup/FreeRide-Releases/releases/tag/v1.0.1.1-preview1)
+
+Текущая сборка — предварительная версия. Компиляция прошла успешно, но полноценная совместная игра втроём ещё не проверена. Для кооператива используйте отдельный приватный мир.
+
+### Возможности
+
+- Снятие стандартного ограничения длины зиплайнов (470 игровых единиц).
+- Движение по тросам в обе стороны: обычный спуск и подъём.
+- Отправка одного бревна вверх по тросу.
+- Настройка клавиши подъёма, в том числе на клавиатурах без NumPad.
+- Оптимизация предварительного отображения длинных тросов.
+- Экспериментальный кооператив: хост и два друга.
+- Автоматическая установка BepInEx и FreeRide на совместимую игру.
+
+### Как установить мод на тросы
+
+1. Закройте The Forest.
+2. Скачайте All-in-One ZIP и полностью распакуйте его.
+3. Запустите `Install-FreeRide.bat`.
+4. При необходимости укажите путь к папке с `TheForest.exe`.
+5. После сообщения `INSTALL OK` запустите игру через Steam.
+
+Требования: оригинальная **The Forest 1.11b, Windows x64**, BepInEx 5.4.23.5. Не для Sons of the Forest. GIROY и ModAPI не нужны.
+
+### Как подниматься по тросу и перевозить брёвна?
+
+Подойдите к нижней части готового зиплайна и нажмите **Num5**. Если в руках есть брёвна, отправится одно бревно; если брёвен нет, начнётся подъём игрока.
+
+### Как изменить клавишу без нампада?
+
+После первого запуска версии 1.0.1.1 закройте игру, откройте файл `The Forest/BepInEx/config/giroy.freeride.cfg` и измените `UpwardKey = Keypad5` на `UpwardKey = F6` или `UpwardKey = Alpha5`. Сохраните файл и перезапустите игру.
+
+### Работает ли мод в мультиплеере?
+
+Кооператив находится в стадии проверки. Все участники должны установить одинаковую версию FreeRide. Настройка клавиши у каждого своя. Выделенные серверы не поддерживаются.
+
+## Support / Поддержка
+
+Report issues through the [GitHub Issues page](https://github.com/PsevdoGroup/FreeRide-Releases/issues). Include the mod version, game version, reproduction steps, and relevant `BepInEx/FreeRide.log` and `BepInEx/LogOutput.log` excerpts. Remove personal information from logs before posting.
+
+This repository contains public downloads and documentation. Development source code is maintained separately. FreeRide is an independent community mod, not an official Endnight Games product.
