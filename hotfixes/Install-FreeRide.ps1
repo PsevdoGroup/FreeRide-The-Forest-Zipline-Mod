@@ -146,7 +146,7 @@ try {
 
     Write-Host 'FreeRide Co-op All-in-One Installer - developer preview' -ForegroundColor Cyan
     Write-Host 'This installer changes only BepInEx loader files when BepInEx is absent, and the FreeRide plugin file.'
-    Write-Host 'It does not install GIROY or ModAPI and does not replace existing third-party plugins.'
+    Write-Host 'It does not install ModAPI and does not replace existing third-party plugins.'
 
     $running = @(Get-Process -Name 'TheForest' -ErrorAction SilentlyContinue)
     if ($running.Count -gt 0) { throw 'Close The Forest before installing FreeRide, then run this installer again.' }
@@ -255,7 +255,7 @@ try {
     Write-Host ''
     Write-Host 'INSTALL OK' -ForegroundColor Green
     Write-Host "FreeRide installed to: $pluginDestination"
-    Write-Host 'GIROY and ModAPI were not installed or changed.'
+    Write-Host 'ModAPI was not installed or changed.'
     Write-Host 'BepInEx is a shared dependency and is intentionally left in place by the uninstaller.'
     Write-Host 'Launch The Forest through Steam. After the game reaches the main menu, check BepInEx\LogOutput.log.'
     $exitCode = 0

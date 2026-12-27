@@ -30,7 +30,7 @@
 4. If prompted, select your game folder containing `TheForest.exe`.
 5. Launch the game after `INSTALL OK`.
 
-Requires the original, unmodified **The Forest 1.11b (Windows x64)** and **BepInEx 5.4.23.5** (included in the installer when needed). Not for Sons of the Forest. GIROY and ModAPI are not required. Install the exact same updated build on all co-op PCs; the version number has not changed.
+Requires the original, unmodified **The Forest 1.11b (Windows x64)** and **BepInEx 5.4.23.5** (included in the installer when needed). Not for Sons of the Forest. ModAPI is not required. Install the exact same updated build on all co-op PCs; the version number has not changed.
 
 ## Change the uphill key
 
@@ -89,7 +89,7 @@ Replace `Keypad5` with `F6`, `Alpha5` or another supported Unity KeyCode. Restar
 4. При необходимости укажите путь к папке с `TheForest.exe`.
 5. После сообщения `INSTALL OK` запустите игру через Steam.
 
-Требования: оригинальная **The Forest 1.11b, Windows x64**, BepInEx 5.4.23.5. Не для Sons of the Forest. GIROY и ModAPI не нужны.
+Требования: оригинальная **The Forest 1.11b, Windows x64**, BepInEx 5.4.23.5. Не для Sons of the Forest. ModAPI не нужен.
 
 ### Как подниматься по тросу и перевозить брёвна?
 
