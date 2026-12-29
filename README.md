@@ -1,57 +1,97 @@
 # FreeRide — The Forest Zipline Mod
 
-**FreeRide by PsevdoGroup** is a free mod for the original **The Forest 1.11b (Steam, Windows x64)**. It extends ground and tree ziplines, adds uphill player travel and uphill log transport, and provides a compact F8 settings panel.
+**PsevdoGroup · 1.0.1.1 Preview 2**
 
-**Current status — 1.0.1.1 preview:** single-player behavior is being prepared for public distribution. The owner confirmed that logs now travel up a previously failing 530.8 m tree-to-tree zipline and arrive as normally pickable logs. The new graphical Setup EXE is still being validated and is not yet published. The current build has not yet been tested with remote co-op players. Do not treat multiplayer as confirmed.
+[Download EXE / Скачать EXE](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview2/FreeRide_Setup_1.0.1.1_x64.exe) · [Release / Релиз](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/tag/v1.0.1.1-preview2) · [EN](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/) · [RU](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/ru/)
 
-## Features
+## EN — English
 
-- Removes the standard zipline length restriction for ground and tree ziplines; practical game and physics limits still apply.
-- **Smart Rope Cost:** no more than one rope is required to build a new zipline. Other recipes and inventory capacity are unchanged.
-- Uphill and downhill player travel.
-- Uphill and downhill log transportation; the long tree-to-tree uphill cargo regression has passed a single-player test.
-- Compact in-game F8 panel: configure the uphill key, gameplay hints and red obstacle warnings.
-- Obstacle-aware placement feedback and adaptive preview updates.
-- No ModAPI dependency, automatic update checker or telemetry.
+FreeRide is a free modification for the original The Forest 1.11b (Steam, Windows x64).
 
-## Download status
+### Features
 
-The only currently published package is **Preview 1**, an older All-in-One ZIP with manual BAT installation. It predates some of the latest development fixes and is retained in the [release archive](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases) for history. It is not the current tested development build.
+- Extended ground and tree-to-tree ziplines, without the standard length restriction.
+- Uphill player travel and log transportation in both directions.
+- Smart Rope Cost — maximum one rope by default.
+- Configurable uphill shortcut, F8 settings, obstacle warnings.
+- Optimized previews and object caching.
+- No ModAPI, telemetry or automatic update checks.
 
-The new graphical Setup EXE is in final validation. It will be published as a separate GitHub Release asset after Windows installation checks and third-party license obligations are complete. The internal SetupPayload ZIP is never the player download.
-
-## Installation
-
-When the new graphical installer is published:
+### Installation
 
 1. Close The Forest.
-2. Run `FreeRide_Setup_<version>_x64.exe`.
-3. Choose Russian or English and review the terms.
-4. Confirm the detected The Forest folder or select it manually.
-5. Complete installation and launch The Forest through Steam.
+2. Download and run [FreeRide_Setup_1.0.1.1_x64.exe](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview2/FreeRide_Setup_1.0.1.1_x64.exe).
+3. Select EN or RU, accept the terms and confirm the game folder.
+4. Complete installation and launch The Forest through Steam.
 
-No archive extraction or manual DLL copying will be required. The wizard is designed to preserve an existing compatible BepInEx installation, other plugins and their configuration. The exact public EXE must pass Windows acceptance before these steps become the supported release instructions.
+The installer includes BepInEx 5.4.23.5 and is designed to preserve compatible existing loaders, plugins and settings. No manual copying is needed. The installer is unsigned. Finish or cancel unfinished blueprints and back up your saves before upgrading.
 
-## Requirements and controls
+**NumPad 5** — uphill travel or uphill log transportation. **F8** — settings (unavailable during active placement).
 
-- Original The Forest 1.11b (Steam), Windows x64. Not for Sons of the Forest.
-- Compatible BepInEx 5.4.23.5; the new installer can supply the loader when it is absent.
-- Default uphill shortcut: **NumPad 5**. Press **F8** in-game to change the key, gameplay hints and obstacle warning.
-- Configuration: `The Forest/BepInEx/config/psevdogroup.freeride.cfg`. Older `giroy.freeride.cfg` settings are migrated if the new configuration does not exist.
-- Close the game before installing, uninstalling or manually editing configuration.
+Config: `BepInEx/config/psevdogroup.freeride.cfg`. Close the game before editing settings manually or uninstalling through Windows installed apps.
 
-## Co-op
+### Compatibility
 
-Co-op support remains experimental. A limited three-player session was observed on an earlier build, but host + remote-client construction, player travel visibility and cargo replication have not yet been re-tested on the current build. These tests are planned separately. All participants must use the exact same build. Dedicated servers are unsupported.
+Single-player gameplay has been owner-tested, including long tree-to-tree uphill cargo. Co-op is experimental; remote-client testing of this build is pending. All peers must use the exact same build. Dedicated servers and Sons of the Forest are not supported. Full installer acceptance testing is pending.
 
-## Support and history
+---
 
-- [Release archive](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases)
-- [Issues and bug reports](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/issues)
-- [English project page](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/)
-- [Русская страница](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/ru/)
-- [PsevdoGroup website](https://psevdogroup.github.io/)
+## RU — Русский
 
-When reporting a problem, include the FreeRide version, The Forest version, steps to reproduce and relevant excerpts from `BepInEx/FreeRide.log` and `BepInEx/LogOutput.log`. Remove personal paths and other private information before sharing logs.
+FreeRide — бесплатная модификация для оригинальной игры The Forest 1.11b (Steam, Windows x64).
 
-FreeRide is an independent community modification and is not affiliated with or endorsed by Endnight Games.
+### Возможности
+
+- Длинные наземные тросы и тросы между деревьями без стандартного ограничения длины.
+- Подъём персонажа по тросу и перевозка брёвен в обе стороны.
+- Smart Rope Cost — максимум одна верёвка по умолчанию.
+- Настраиваемая клавиша подъёма, настройки F8 и предупреждения о препятствиях.
+- Оптимизация предварительной модели троса и кэширование объектов.
+- Без ModAPI, телеметрии и автоматической проверки обновлений.
+
+### Установка
+
+1. Закройте The Forest.
+2. Скачайте и запустите [FreeRide_Setup_1.0.1.1_x64.exe](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview2/FreeRide_Setup_1.0.1.1_x64.exe).
+3. Выберите RU или EN, примите условия и подтвердите папку игры.
+4. Завершите установку и запустите The Forest через Steam.
+
+Установщик включает BepInEx 5.4.23.5 и предназначен для сохранения совместимого загрузчика, других плагинов и настроек. Ручное копирование не требуется. Установщик не подписан цифровой подписью. Перед обновлением завершите или отмените незаконченные чертежи и сделайте резервную копию сохранений.
+
+**NumPad 5** — подъём по тросу или отправка бревна вверх. **F8** — настройки (недоступны во время размещения чертежа).
+
+Конфигурация: `BepInEx/config/psevdogroup.freeride.cfg`. Закройте игру перед ручным редактированием настроек или удалением через список установленных приложений Windows.
+
+### Совместимость
+
+Одиночная игра проверена владельцем проекта, включая перевозку брёвен вверх по длинным тросам между деревьями. Кооператив экспериментальный; проверка текущей сборки с удалёнными игроками ещё предстоит. Всем участникам нужна одинаковая сборка. Выделенные серверы и Sons of the Forest не поддерживаются. Полная проверка установщика ещё предстоит.
+
+---
+
+## Downloads / Файлы
+
+| File / Файл | Description / Описание |
+| --- | --- |
+| [FreeRide_Setup_1.0.1.1_x64.exe](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview2/FreeRide_Setup_1.0.1.1_x64.exe) | Installer / Установщик |
+| [EXE.sha256](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview2/FreeRide_Setup_1.0.1.1_x64.exe.sha256) | SHA-256 |
+| [UnityDoorstop_4.5.0_source.zip](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview2/UnityDoorstop_4.5.0_source.zip) | LGPL-2.1 corresponding source / Исходники сторонней библиотеки |
+
+**EN:** Only the EXE is required for installation.
+
+**RU:** Для установки нужен только EXE.
+
+SHA-256: `5EDAE0BD3B1E2407D7C082E623B0F23DE868E4EAB6287C77B667CF40C9841454`
+
+## Links / Ссылки
+
+- [FreeRide — EN](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/)
+- [FreeRide — RU](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/ru/)
+- [PsevdoGroup](https://psevdogroup.github.io/)
+- [Release archive / Архив релизов](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases)
+- [Bug reports / Сообщить об ошибке](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/issues)
+
+**EN:** Independent community modification, not affiliated with Endnight Games. Third-party components retain their own licenses. Older ZIP releases are retained for rollback.
+
+**RU:** Независимая модификация, не связанная с Endnight Games. Сторонние компоненты распространяются на условиях собственных лицензий. Старые ZIP-релизы сохранены для отката.
+
+**© 2026 PsevdoGroup**
