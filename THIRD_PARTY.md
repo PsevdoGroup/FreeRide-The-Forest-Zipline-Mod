@@ -26,3 +26,14 @@ The retrieved upstream license notices are copied into the installer and retaine
 FreeRide использует перечисленные выше сторонние компоненты. Их лицензии действуют независимо от условий FreeRide. Исходный код UnityDoorstop 4.5.0 предоставляется в [отдельном архиве](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/download/v1.0.1.1-preview2/UnityDoorstop_4.5.0_source.zip) на [странице релиза](https://github.com/PsevdoGroup/FreeRide-The-Forest-Zipline-Mod/releases/tag/v1.0.1.1-preview2). Игрокам для установки достаточно EXE. Исходники самого FreeRide в этом архиве отсутствуют.
 
 Full upstream notices are available in the installed Licenses directory and at the upstream links above. / Полные тексты лицензий доступны в установленной папке Licenses и по ссылкам на оригинальные проекты выше.
+
+## License texts / Тексты лицензий
+
+- [BepInEx-MIT.txt](licenses/BepInEx-MIT.txt)
+- [BepInEx.Harmony-MIT.txt](licenses/BepInEx.Harmony-MIT.txt)
+- [Harmony-MIT.txt](licenses/Harmony-MIT.txt)
+- [HarmonyX-MIT.txt](licenses/HarmonyX-MIT.txt)
+- [InnoSetup-License.txt](licenses/InnoSetup-License.txt)
+- [Mono.Cecil-MIT.txt](licenses/Mono.Cecil-MIT.txt)
+- [MonoMod-MIT.txt](licenses/MonoMod-MIT.txt)
+- [UnityDoorstop-LGPL-2.1.txt](licenses/UnityDoorstop-LGPL-2.1.txt)
