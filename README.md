@@ -84,10 +84,6 @@ SHA-256: `5EDAE0BD3B1E2407D7C082E623B0F23DE868E4EAB6287C77B667CF40C9841454`
 
 ## Links / Ссылки
 
-- [Terms of use / Условия использования](TERMS.md)
-- [Third-party licenses / Лицензии сторонних компонентов](THIRD_PARTY.md)
-- [Privacy / Конфиденциальность](https://github.com/PsevdoGroup/psevdogroup.github.io/blob/main/PRIVACY.md)
-
 - [FreeRide — EN](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/)
 - [FreeRide — RU](https://psevdogroup.github.io/FreeRide-The-Forest-Zipline-Mod/ru/)
 - [PsevdoGroup](https://psevdogroup.github.io/)
@@ -101,5 +97,9 @@ SHA-256: `5EDAE0BD3B1E2407D7C082E623B0F23DE868E4EAB6287C77B667CF40C9841454`
 **EN:** GitHub's automatic source archives contain the public repository files, not FreeRide's private source. The old updater manifest and manual installation hotfix are retained only for earlier releases. Do not use them with Preview 2. Use mods only where permitted by applicable game/platform terms and with all co-op participants' consent. Do not post personal data or unredacted logs in public issues.
 
 **RU:** Автоматические архивы Source code содержат файлы публичного репозитория, а не закрытые исходники FreeRide. Старый манифест обновлений и исправление ручного установщика сохранены только для прежних релизов. Не используйте их с Preview 2. Используйте моды только там, где это допускается условиями игры и платформы, и с согласия всех участников кооператива. Не публикуйте личные данные и неотредактированные журналы в Issues.
+
+- [Terms of use / Условия использования](TERMS.md)
+- [Third-party licenses / Лицензии сторонних компонентов](THIRD_PARTY.md)
+- [Privacy / Конфиденциальность](https://github.com/PsevdoGroup/psevdogroup.github.io/blob/main/PRIVACY.md)
 
 **© 2026 PsevdoGroup**
